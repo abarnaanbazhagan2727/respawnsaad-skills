@@ -1,0 +1,17 @@
+{
+ "skill": "cliffhanger-publishing-analytics",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use cliffhanger-publishing-analytics on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "[ ] Caption formula followed; part numbers and titles consistent.",
+    "[ ] AI disclosure applied where required; fictional AI-illustrated story captioned as such (verify current platform rule).",
+    "[ ] Music licensed for the destination platform; record filed.",
+    "[ ] Parts scheduled consecutively; Part 1 pinned/playlist where allowed.",
+    "[ ] No part promised that is not ready or firmly planned."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "skill": "autonomous-webtoon-operator",
+ "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half. Fixed 2026-12-18 after eval: removed duplicated should_trigger prompts that belong only in should_not_trigger.",
+ "should_trigger": [
+  {
+   "prompt": "Help me with this: Running a recurring serialized illustrated-story series on [your channel] with a defined format and quality bar.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: You want research \u2192 story \u2192 panels \u2192 lettering \u2192 edit \u2192 sound \u2192 QC \u2192 package \u2192 analytics handled as one pipeline.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Quality can be expressed as measurable gates (counts, sizes, scores) rather than taste alone.",
+   "split": "tuning"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Help me with this: The story, characters, or style would copy another creator's heroine, stories, music, or identity \u2014 original work only; learn principles, never copy.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Policy-sensitive content decisions are the point of the episode; those need a human decision before production.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: No one can perform the human-only gates (account login, payments, required manual upload); the pipeline will stall at publish.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Platform rules for AI disclosure/music have not been verified for the destination; check current rules before the run.",
+   "split": "held-out"
+  }
+ ]
+}

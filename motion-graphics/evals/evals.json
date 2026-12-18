@@ -1,0 +1,17 @@
+{
+ "skill": "motion-graphics",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use motion-graphics on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "[ ] Only the five tokens used; no ad-hoc curves.",
+    "[ ] One focal element animates first; entrance order equals reading order.",
+    "[ ] Hook and emphasis words animated; everything else calm. If every word does a backflip, nothing stands out.",
+    "[ ] Exits leave in the direction motion was heading, never reversed, never the entrance ease played backwards.",
+    "[ ] Text timing from the cue sheet, never hardcoded inside draw code."
+   ]
+  }
+ ]
+}

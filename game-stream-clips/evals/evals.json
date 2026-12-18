@@ -1,0 +1,17 @@
+{
+ "skill": "game-stream-clips",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use game-stream-clips on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "Only creators who allow clipping; credit on screen and in caption.",
+    "Gameplay verified in real frames; no menus, waiting rooms, or static pictures.",
+    "Story check passed: setup, unexpected beat, reaction, clean end.",
+    "Hook true to the picture; emphasis and emoji within convention.",
+    "Text clear of button zones and safe in a 4:5 crop."
+   ]
+  }
+ ]
+}

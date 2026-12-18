@@ -1,0 +1,41 @@
+# Optional periodic drift check for a skills repository.
+# Copy into .github/workflows/skill-audit.yml in the target repository and
+# adjust the skill path. Read-only: it runs only the auditor's bundled
+# inventory, validation, scan, and link scripts, uploads the evidence as an
+# artefact, and never edits, merges, publishes, or executes target code.
+# A human still reviews drift, re-runs evals, and applies any fix.
+name: Skill audit drift check
+
+on:
+  schedule:
+    - cron: "17 6 1 * *" # monthly, first day, 06:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Vendor the auditor scripts into the repository, for example under
+      # tools/skill-premium-auditor/scripts/, so this workflow never
+      # downloads code at audit time.
+      - name: Inventory
+        run: python3 tools/skill-premium-auditor/scripts/inventory.py . --json audit-inventory.json
+      - name: Validate frontmatter
+        run: python3 tools/skill-premium-auditor/scripts/validate_frontmatter.py . --json audit-frontmatter.json
+      - name: Static scan (triage only)
+        run: python3 tools/skill-premium-auditor/scripts/static_scan.py . --json audit-scan.json
+      - name: Link check
+        run: python3 tools/skill-premium-auditor/scripts/link_check.py . --json audit-links.json
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skill-audit-evidence
+          path: audit-*.json

@@ -1,0 +1,40 @@
+{
+ "skill": "youtube-operator",
+ "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half.",
+ "should_trigger": [
+  {
+   "prompt": "Help me with this: Planning a content calendar or editorial strategy.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Writing scripts and packaging metadata.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Pre-publish checks, publishing, and post-publish verification.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Performance reviews, title or thumbnail experiments, and comment engagement.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Weekly strategy review.",
+   "split": "tuning"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Help me with this: To publish without the channel owner's explicit approval for that video.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: To automate engagement deceptively, buy metrics, or imitate another channel.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: With simulated analytics presented as real. Simulated data is marked unverified and excluded from baselines and recommendations.",
+   "split": "tuning"
+  }
+ ]
+}

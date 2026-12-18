@@ -1,0 +1,17 @@
+{
+ "skill": "color-grading",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use color-grading on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "Master chain used once at final encode, never on a lossy intermediate",
+    "Delivery is Rec.709 limited range, H.264, yuv420p, all four colour tags present",
+    "Numeric QC gate run (ffprobe/signalstats or scripts/qc_check.py) with output filed",
+    "No photographic/face-camera main content graded with this chain",
+    "Any look change is a new LUT version, not retro-applied mid-series"
+   ]
+  }
+ ]
+}

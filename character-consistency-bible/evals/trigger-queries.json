@@ -1,0 +1,32 @@
+{
+ "skill": "character-consistency-bible",
+ "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half. Fixed 2026-12-18 after eval: removed duplicated should_trigger prompts that belong only in should_not_trigger.",
+ "should_trigger": [
+  {
+   "prompt": "Help me with this: Starting any serialized illustrated story, webtoon, comic, or recurring-character visual series for [your channel]/[your brand].",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: A character's face/outfit has started drifting between episodes and needs locking down.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Handing generation to another person/model and needing identical results.",
+   "split": "tuning"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Help me with this: One-off illustration with no recurring characters; a simple style note suffices.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: The \"reference\" would be a real person's likeness without consent \u2014 never build a bible around an identifiable real person you do not have rights to depict.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Copying another creator's character design or identity; build original characters, learn principles only.",
+   "split": "tuning"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "skill": "suspense-webtoon-story-engine",
+ "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half.",
+ "should_trigger": [
+  {
+   "prompt": "Help me with this: Writing a new suspense, mystery, thriller, or crime-awareness webtoon episode or arc.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Turning a premise into panel beats and exact bubble dialogue.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Planning a multi-part series with honest cliffhangers.",
+   "split": "tuning"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Help me with this: Copying another creator's characters, scripts, titles, scenes, or identity.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Graphic sexual content, exploitation detail, real-person likeness without rights, or instructions for wrongdoing.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: Presenting unverified helplines, legal claims, or safety advice as fact.",
+   "split": "tuning"
+  }
+ ]
+}

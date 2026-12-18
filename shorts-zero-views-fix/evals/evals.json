@@ -1,0 +1,17 @@
+{
+ "skill": "shorts-zero-views-fix",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use shorts-zero-views-fix on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "Diagnosis uses Studio data, not the public counter alone.",
+    "Every claim is labelled FACT, SIGNAL, or SPECULATION.",
+    "No folklore presented as a rule: no verification block, no fixed push timetable, no seed size.",
+    "The fix changes originality, not just packaging.",
+    "Nothing in the plan buys, fakes, or exchanges engagement."
+   ]
+  }
+ ]
+}
