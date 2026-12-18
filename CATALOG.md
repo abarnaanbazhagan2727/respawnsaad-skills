@@ -27,7 +27,7 @@ S = most premium / unique / SaaS-like, rarely uploaded as a standalone skill. A 
 ## Install (after publish)
 
 ```bash
-npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
+npx skills add respawnsaad/respawnsaad-skills --skill <skill-name>
 # or copy any skill folder into your agent skills directory
 ```
 
@@ -39,7 +39,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 98 lines
 - **Tags/topics:** agent-skills, video, animated-reel, animated, reel
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill animated-reel`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill animated-reel`
 - **Example prompt:** "Use animated-reel for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [animated-reel/SKILL.md](animated-reel/SKILL.md)
@@ -50,7 +50,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 86 lines
 - **Tags/topics:** agent-skills, webtoon, autonomous-webtoon-operator, autonomous, webtoon, operator
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill autonomous-webtoon-operator`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill autonomous-webtoon-operator`
 - **Example prompt:** "Use autonomous-webtoon-operator for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [autonomous-webtoon-operator/SKILL.md](autonomous-webtoon-operator/SKILL.md)
@@ -61,7 +61,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 77 lines
 - **Tags/topics:** agent-skills, webtoon, character-consistency-bible, character, consistency, bible
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill character-consistency-bible`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill character-consistency-bible`
 - **Example prompt:** "Use character-consistency-bible for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [character-consistency-bible/SKILL.md](character-consistency-bible/SKILL.md)
@@ -72,7 +72,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 78 lines
 - **Tags/topics:** agent-skills, webtoon, cliffhanger-publishing-analytics, cliffhanger, publishing, analytics
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill cliffhanger-publishing-analytics`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill cliffhanger-publishing-analytics`
 - **Example prompt:** "Use cliffhanger-publishing-analytics for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [cliffhanger-publishing-analytics/SKILL.md](cliffhanger-publishing-analytics/SKILL.md)
@@ -83,7 +83,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 127 lines
 - **Tags/topics:** agent-skills, video, color-grading, color, grading
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill color-grading`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill color-grading`
 - **Example prompt:** "Use color-grading for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [color-grading/SKILL.md](color-grading/SKILL.md)
@@ -91,10 +91,10 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 ## 6. game-stream-clips — Tier S
 
 - **Description:** Turn long game streams into clean vertical clips through a guided workflow — choose count, recency, and style; find the most-viewed suitable streams; skip menus and waiting; pick funny or shocking gameplay moments; render 9:16 clips with hook text and captions plus a posting pack. Works for any game topic. Use when clipping a stream or streamer into short vertical videos for short-form platforms. Not for for creators who do not allow clipping. Only clip creators who permit it, including through paid clipping programmes where applicable.
-- **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 135 lines
+- **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 2.0.0 | **Size:** 228 lines + 9 references + 6 scripts
 - **Tags/topics:** agent-skills, video, game-stream-clips, game, stream, clips
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill game-stream-clips`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill game-stream-clips`
 - **Example prompt:** "Use game-stream-clips for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [game-stream-clips/SKILL.md](game-stream-clips/SKILL.md)
@@ -105,7 +105,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 128 lines
 - **Tags/topics:** agent-skills, video, motion-graphics, motion, graphics
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill motion-graphics`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill motion-graphics`
 - **Example prompt:** "Use motion-graphics for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [motion-graphics/SKILL.md](motion-graphics/SKILL.md)
@@ -116,7 +116,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 80 lines
 - **Tags/topics:** agent-skills, video, muted-first-reel-assembly, muted, first, reel
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill muted-first-reel-assembly`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill muted-first-reel-assembly`
 - **Example prompt:** "Use muted-first-reel-assembly for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [muted-first-reel-assembly/SKILL.md](muted-first-reel-assembly/SKILL.md)
@@ -127,7 +127,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 154 lines
 - **Tags/topics:** agent-skills, seo-content, purple-cow, purple
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill purple-cow`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill purple-cow`
 - **Example prompt:** "Use purple-cow for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [purple-cow/SKILL.md](purple-cow/SKILL.md)
@@ -138,7 +138,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 145 lines
 - **Tags/topics:** agent-skills, video, shorts-zero-views-fix, shorts, zero, views
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill shorts-zero-views-fix`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill shorts-zero-views-fix`
 - **Example prompt:** "Use shorts-zero-views-fix for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [shorts-zero-views-fix/SKILL.md](shorts-zero-views-fix/SKILL.md)
@@ -149,7 +149,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 56 lines
 - **Tags/topics:** agent-skills, webtoon, speech-bubble-lettering-cover, speech, bubble, lettering
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill speech-bubble-lettering-cover`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill speech-bubble-lettering-cover`
 - **Example prompt:** "Use speech-bubble-lettering-cover for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [speech-bubble-lettering-cover/SKILL.md](speech-bubble-lettering-cover/SKILL.md)
@@ -160,7 +160,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 56 lines
 - **Tags/topics:** agent-skills, webtoon, suspense-webtoon-story-engine, suspense, webtoon, story
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill suspense-webtoon-story-engine`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill suspense-webtoon-story-engine`
 - **Example prompt:** "Use suspense-webtoon-story-engine for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [suspense-webtoon-story-engine/SKILL.md](suspense-webtoon-story-engine/SKILL.md)
@@ -171,7 +171,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** webtoon | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 56 lines
 - **Tags/topics:** agent-skills, webtoon, webtoon-panel-prompt-director, webtoon, panel, prompt
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill webtoon-panel-prompt-director`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill webtoon-panel-prompt-director`
 - **Example prompt:** "Use webtoon-panel-prompt-director for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [webtoon-panel-prompt-director/SKILL.md](webtoon-panel-prompt-director/SKILL.md)
@@ -182,7 +182,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 58 lines
 - **Tags/topics:** agent-skills, video, whop-clipping-monetization, whop, clipping, monetization
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill whop-clipping-monetization`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill whop-clipping-monetization`
 - **Example prompt:** "Use whop-clipping-monetization for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [whop-clipping-monetization/SKILL.md](whop-clipping-monetization/SKILL.md)
@@ -193,7 +193,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 182 lines
 - **Tags/topics:** agent-skills, video, youtube-operator, youtube, operator
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill youtube-operator`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill youtube-operator`
 - **Example prompt:** "Use youtube-operator for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [youtube-operator/SKILL.md](youtube-operator/SKILL.md)
@@ -204,7 +204,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 62 lines
 - **Tags/topics:** agent-skills, ai-ops, ai-content-qa, content
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill ai-content-qa`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill ai-content-qa`
 - **Example prompt:** "Use ai-content-qa for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [ai-content-qa/SKILL.md](ai-content-qa/SKILL.md)
@@ -215,7 +215,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 58 lines
 - **Tags/topics:** agent-skills, seo-content, ai-seo-discovery, discovery
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill ai-seo-discovery`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill ai-seo-discovery`
 - **Example prompt:** "Use ai-seo-discovery for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [ai-seo-discovery/SKILL.md](ai-seo-discovery/SKILL.md)
@@ -226,7 +226,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 101 lines
 - **Tags/topics:** agent-skills, ai-ops, ai-tool-research, tool, research
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill ai-tool-research`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill ai-tool-research`
 - **Example prompt:** "Use ai-tool-research for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [ai-tool-research/SKILL.md](ai-tool-research/SKILL.md)
@@ -237,7 +237,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 148 lines
 - **Tags/topics:** agent-skills, seo-content, blog-writing, blog, writing
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill blog-writing`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill blog-writing`
 - **Example prompt:** "Use blog-writing for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [blog-writing/SKILL.md](blog-writing/SKILL.md)
@@ -248,7 +248,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 105 lines
 - **Tags/topics:** agent-skills, video, carousel-thumbnail-design, carousel, thumbnail, design
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill carousel-thumbnail-design`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill carousel-thumbnail-design`
 - **Example prompt:** "Use carousel-thumbnail-design for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [carousel-thumbnail-design/SKILL.md](carousel-thumbnail-design/SKILL.md)
@@ -259,7 +259,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 59 lines
 - **Tags/topics:** agent-skills, ai-ops, delegated-job-application-gate, delegated, application, gate
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill delegated-job-application-gate`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill delegated-job-application-gate`
 - **Example prompt:** "Use delegated-job-application-gate for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [delegated-job-application-gate/SKILL.md](delegated-job-application-gate/SKILL.md)
@@ -270,7 +270,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 140 lines
 - **Tags/topics:** agent-skills, seo-content, description-writing, description, writing
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill description-writing`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill description-writing`
 - **Example prompt:** "Use description-writing for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [description-writing/SKILL.md](description-writing/SKILL.md)
@@ -281,7 +281,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 59 lines
 - **Tags/topics:** agent-skills, video, gaming-channel-growth-playbook, gaming, channel, growth
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill gaming-channel-growth-playbook`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill gaming-channel-growth-playbook`
 - **Example prompt:** "Use gaming-channel-growth-playbook for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [gaming-channel-growth-playbook/SKILL.md](gaming-channel-growth-playbook/SKILL.md)
@@ -292,7 +292,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 107 lines
 - **Tags/topics:** agent-skills, seo-content, human-reply, human, reply
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill human-reply`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill human-reply`
 - **Example prompt:** "Use human-reply for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [human-reply/SKILL.md](human-reply/SKILL.md)
@@ -303,7 +303,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 115 lines
 - **Tags/topics:** agent-skills, seo-content, post-publish-qa, post, publish
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill post-publish-qa`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill post-publish-qa`
 - **Example prompt:** "Use post-publish-qa for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [post-publish-qa/SKILL.md](post-publish-qa/SKILL.md)
@@ -314,7 +314,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 152 lines
 - **Tags/topics:** agent-skills, video, thumbnail-design, thumbnail, design
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill thumbnail-design`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill thumbnail-design`
 - **Example prompt:** "Use thumbnail-design for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [thumbnail-design/SKILL.md](thumbnail-design/SKILL.md)
@@ -325,7 +325,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 61 lines
 - **Tags/topics:** agent-skills, seo-content, tiktok-video-seo, tiktok, video
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill tiktok-video-seo`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill tiktok-video-seo`
 - **Example prompt:** "Use tiktok-video-seo for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [tiktok-video-seo/SKILL.md](tiktok-video-seo/SKILL.md)
@@ -336,7 +336,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 139 lines
 - **Tags/topics:** agent-skills, seo-content, top5-rankings, top5, rankings
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill top5-rankings`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill top5-rankings`
 - **Example prompt:** "Use top5-rankings for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [top5-rankings/SKILL.md](top5-rankings/SKILL.md)
@@ -347,7 +347,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 120 lines
 - **Tags/topics:** agent-skills, seo-content, trend-intelligence, trend, intelligence
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill trend-intelligence`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill trend-intelligence`
 - **Example prompt:** "Use trend-intelligence for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [trend-intelligence/SKILL.md](trend-intelligence/SKILL.md)
@@ -358,7 +358,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 114 lines
 - **Tags/topics:** agent-skills, ai-ops, verified-positioning-gate, verified, positioning, gate
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill verified-positioning-gate`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill verified-positioning-gate`
 - **Example prompt:** "Use verified-positioning-gate for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [verified-positioning-gate/SKILL.md](verified-positioning-gate/SKILL.md)
@@ -369,7 +369,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 60 lines
 - **Tags/topics:** agent-skills, seo-content, video-post-writing-seo, video, post, writing
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill video-post-writing-seo`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill video-post-writing-seo`
 - **Example prompt:** "Use video-post-writing-seo for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [video-post-writing-seo/SKILL.md](video-post-writing-seo/SKILL.md)
@@ -380,7 +380,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** video | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 135 lines
 - **Tags/topics:** agent-skills, video, video-script-retention, video, script, retention
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill video-script-retention`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill video-script-retention`
 - **Example prompt:** "Use video-script-retention for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [video-script-retention/SKILL.md](video-script-retention/SKILL.md)
@@ -391,7 +391,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 140 lines
 - **Tags/topics:** agent-skills, seo-content, viral-seo, viral
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill viral-seo`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill viral-seo`
 - **Example prompt:** "Use viral-seo for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [viral-seo/SKILL.md](viral-seo/SKILL.md)
@@ -402,7 +402,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 79 lines
 - **Tags/topics:** agent-skills, web-business, a11y-performance-audit, a11y, performance, audit
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill a11y-performance-audit`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill a11y-performance-audit`
 - **Example prompt:** "Use a11y-performance-audit for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [a11y-performance-audit/SKILL.md](a11y-performance-audit/SKILL.md)
@@ -413,7 +413,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 58 lines
 - **Tags/topics:** agent-skills, ai-ops, ai-agents-automation, agents, automation
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill ai-agents-automation`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill ai-agents-automation`
 - **Example prompt:** "Use ai-agents-automation for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [ai-agents-automation/SKILL.md](ai-agents-automation/SKILL.md)
@@ -424,7 +424,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 75 lines
 - **Tags/topics:** agent-skills, web-business, analytics-experiment-log, analytics, experiment
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill analytics-experiment-log`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill analytics-experiment-log`
 - **Example prompt:** "Use analytics-experiment-log for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [analytics-experiment-log/SKILL.md](analytics-experiment-log/SKILL.md)
@@ -435,7 +435,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 76 lines
 - **Tags/topics:** agent-skills, web-business, astro-static-builder, astro, static, builder
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill astro-static-builder`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill astro-static-builder`
 - **Example prompt:** "Use astro-static-builder for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [astro-static-builder/SKILL.md](astro-static-builder/SKILL.md)
@@ -446,7 +446,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 139 lines
 - **Tags/topics:** agent-skills, seo-content, blogger-seo-ranking, blogger, ranking
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill blogger-seo-ranking`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill blogger-seo-ranking`
 - **Example prompt:** "Use blogger-seo-ranking for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [blogger-seo-ranking/SKILL.md](blogger-seo-ranking/SKILL.md)
@@ -457,7 +457,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 79 lines
 - **Tags/topics:** agent-skills, web-business, cloudflare-deploy-domain, cloudflare, deploy, domain
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill cloudflare-deploy-domain`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill cloudflare-deploy-domain`
 - **Example prompt:** "Use cloudflare-deploy-domain for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [cloudflare-deploy-domain/SKILL.md](cloudflare-deploy-domain/SKILL.md)
@@ -468,7 +468,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 110 lines
 - **Tags/topics:** agent-skills, seo-content, fb-ig-scheduling, scheduling
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill fb-ig-scheduling`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill fb-ig-scheduling`
 - **Example prompt:** "Use fb-ig-scheduling for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [fb-ig-scheduling/SKILL.md](fb-ig-scheduling/SKILL.md)
@@ -479,7 +479,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 100 lines
 - **Tags/topics:** agent-skills, ai-ops, feedback-loop, feedback, loop
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill feedback-loop`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill feedback-loop`
 - **Example prompt:** "Use feedback-loop for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [feedback-loop/SKILL.md](feedback-loop/SKILL.md)
@@ -490,7 +490,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 95 lines
 - **Tags/topics:** agent-skills, web-business, gumroad-regression-qa, gumroad, regression
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill gumroad-regression-qa`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill gumroad-regression-qa`
 - **Example prompt:** "Use gumroad-regression-qa for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [gumroad-regression-qa/SKILL.md](gumroad-regression-qa/SKILL.md)
@@ -501,7 +501,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 77 lines
 - **Tags/topics:** agent-skills, web-business, honest-positioning-copy, honest, positioning, copy
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill honest-positioning-copy`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill honest-positioning-copy`
 - **Example prompt:** "Use honest-positioning-copy for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [honest-positioning-copy/SKILL.md](honest-positioning-copy/SKILL.md)
@@ -512,7 +512,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 76 lines
 - **Tags/topics:** agent-skills, web-business, lead-magnet-checklist, lead, magnet, checklist
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill lead-magnet-checklist`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill lead-magnet-checklist`
 - **Example prompt:** "Use lead-magnet-checklist for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [lead-magnet-checklist/SKILL.md](lead-magnet-checklist/SKILL.md)
@@ -523,7 +523,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 77 lines
 - **Tags/topics:** agent-skills, web-business, linkedin-launch-pack, linkedin, launch, pack
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill linkedin-launch-pack`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill linkedin-launch-pack`
 - **Example prompt:** "Use linkedin-launch-pack for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [linkedin-launch-pack/SKILL.md](linkedin-launch-pack/SKILL.md)
@@ -534,7 +534,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 76 lines
 - **Tags/topics:** agent-skills, web-business, motion-with-restraint, motion, with, restraint
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill motion-with-restraint`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill motion-with-restraint`
 - **Example prompt:** "Use motion-with-restraint for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [motion-with-restraint/SKILL.md](motion-with-restraint/SKILL.md)
@@ -545,7 +545,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** ai-ops | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 99 lines
 - **Tags/topics:** agent-skills, ai-ops, platform-policy-disclosure, platform, policy, disclosure
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill platform-policy-disclosure`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill platform-policy-disclosure`
 - **Example prompt:** "Use platform-policy-disclosure for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [platform-policy-disclosure/SKILL.md](platform-policy-disclosure/SKILL.md)
@@ -556,7 +556,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 79 lines
 - **Tags/topics:** agent-skills, web-business, portfolio-ux-blueprint, portfolio, blueprint
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill portfolio-ux-blueprint`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill portfolio-ux-blueprint`
 - **Example prompt:** "Use portfolio-ux-blueprint for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [portfolio-ux-blueprint/SKILL.md](portfolio-ux-blueprint/SKILL.md)
@@ -567,7 +567,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 77 lines
 - **Tags/topics:** agent-skills, web-business, pricing-faq-objection, pricing, objection
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill pricing-faq-objection`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill pricing-faq-objection`
 - **Example prompt:** "Use pricing-faq-objection for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [pricing-faq-objection/SKILL.md](pricing-faq-objection/SKILL.md)
@@ -578,7 +578,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 114 lines
 - **Tags/topics:** agent-skills, seo-content, prompt-writing, prompt, writing
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill prompt-writing`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill prompt-writing`
 - **Example prompt:** "Use prompt-writing for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [prompt-writing/SKILL.md](prompt-writing/SKILL.md)
@@ -589,7 +589,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 58 lines
 - **Tags/topics:** agent-skills, web-business, sample-breakdown-builder, sample, breakdown, builder
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill sample-breakdown-builder`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill sample-breakdown-builder`
 - **Example prompt:** "Use sample-breakdown-builder for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [sample-breakdown-builder/SKILL.md](sample-breakdown-builder/SKILL.md)
@@ -600,7 +600,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** seo-content | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 61 lines
 - **Tags/topics:** agent-skills, seo-content, seo-og-social-card, social, card
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill seo-og-social-card`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill seo-og-social-card`
 - **Example prompt:** "Use seo-og-social-card for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [seo-og-social-card/SKILL.md](seo-og-social-card/SKILL.md)
@@ -611,7 +611,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** web-business | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 56 lines
 - **Tags/topics:** agent-skills, web-business, visual-system-screenshot, visual, system, screenshot
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill visual-system-screenshot`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill visual-system-screenshot`
 - **Example prompt:** "Use visual-system-screenshot for my project: [describe your goal, inputs and constraints]. Follow its quality gates and show me the checklist result."
 - **What you get:** Purpose, when to use/not, required inputs, detailed step-by-step workflow, outputs, quality-gates checklist, failure modes & fixes, generic example. No fake guarantees.
 - **File:** [visual-system-screenshot/SKILL.md](visual-system-screenshot/SKILL.md)
@@ -622,7 +622,7 @@ npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>
 - **Category:** meta-quality | **Author:** RespawnSaad | **License:** MIT | **Version:** 1.0.0 | **Size:** 366 lines + 6 references + 5 read-only scripts + evals
 - **Tags/topics:** agent-skills, claude-code-skill, codex-skill, skill-audit, quality-gate, security-audit, evals, github
 - **Works with:** Claude Code, Codex, Cursor, Gemini CLI, Copilot, any SKILL.md agent
-- **Install:** `npx skills add JokerHTML/respawnsaad-skills --skill skill-premium-auditor`
+- **Install:** `npx skills add respawnsaad/respawnsaad-skills --skill skill-premium-auditor`
 - **Example prompt:** "Use skill-premium-auditor to grade this skills repo: is it premium, is it safe to install, and what are the top five upgrades?"
 - **What you get:** Read-only audit, security verdict, sandbox install test, eval evidence check, deterministic 100-point score with hard caps, prioritised upgrades, approval-only apply mode, periodic drift re-check. Never executes untrusted code, never auto-publishes.
 - **File:** [skill-premium-auditor/SKILL.md](skill-premium-auditor/SKILL.md)
