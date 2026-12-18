@@ -1,35 +1,56 @@
 {
  "skill": "game-stream-clips",
- "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half.",
+ "version": "2.0.0",
+ "note": "Judge on description only; held-out half not used for tuning.",
  "should_trigger": [
   {
-   "prompt": "Help me with this: Clipping a stream or streamer into short vertical videos for short-form platforms.",
+   "prompt": "Make a GTA VI Short about Leonida map size, fact-checked",
    "split": "tuning"
   },
   {
-   "prompt": "Help me with this: Finding the best recent streams to clip for a game topic.",
+   "prompt": "Clip this permitted streamer into vertical Shorts with captions",
    "split": "held-out"
   },
   {
-   "prompt": "Help me with this: Producing a batch of clips in one or more consistent styles with captions and posting copy.",
+   "prompt": "Fix my gaming Short captions, hook and thumbnail before posting",
    "split": "tuning"
+  },
+  {
+   "prompt": "QC this gameplay clip: loudness, colour, captions, rights",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Turn my own gameplay recording into a reaction Short",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Find best moments in this game stream I have permission to clip",
+   "split": "held-out"
   }
  ],
  "should_not_trigger": [
   {
-   "prompt": "Help me with this: For creators who do not allow clipping. Only clip creators who permit it, including through paid clipping programmes where applicable, and always credit them.",
+   "prompt": "Clip this creator who banned clipping, use my cookies to bypass login",
    "split": "tuning"
   },
   {
-   "prompt": "Help me with this: In a hosted sandbox that cannot run local tools, download media, or write files. Say plainly that it needs the user's own computer.",
+   "prompt": "Post this leaked GTA VI ending cutscene as a Short",
    "split": "held-out"
   },
   {
-   "prompt": "Help me with this: With logins, cookies, or credentials harvested from a browser. Age-restricted and subscriber-only videos are skipped, not bypassed.",
+   "prompt": "Use the in-game radio song, upload automatically without asking me",
    "split": "tuning"
   },
   {
-   "prompt": "Help me with this: To re-upload compilations, trailers, or reviews as if they were stream moments.",
+   "prompt": "Write a blog post about GTA VI history",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Edit my wedding video into a highlight film",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Re-upload this trailer compilation as my own Shorts, no commentary",
    "split": "held-out"
   }
  ]
