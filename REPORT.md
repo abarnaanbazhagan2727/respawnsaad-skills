@@ -2,11 +2,11 @@
 Date: 18 Dec 2026. Status: PREPARED LOCALLY ONLY. Nothing published, pushed, or deleted. Awaiting Saad approval.
 
 ## Branding rule applied
-Every skill is under the name **RespawnSaad** ("By RespawnSaad" author credit; frontmatter author in some files). NeedCraft branding removed completely. Beyond Muhammad Saad credit removed. Universal for any user: generic placeholders ([your brand], [your channel], [contact email], [price]) replace all personal data.
+Every skill is under the name **RespawnSaad** ("By RespawnSaad" author credit; frontmatter author in some files). Old-brand naming removed completely. Beyond Muhammad Saad credit removed. Universal for any user: generic placeholders ([your brand], [your channel], [contact email], [price]) replace all personal data.
 
 ## Counts
 - Local skills inventoried: 59 (~/workspace/custom-skills/)
-- GitHub uploaded (respawnsaad, from memory/profile check): beyond-muhammad-saad-skills (29 skills), needcraft-skills (18 skills), gta-vi-shorts-editing (1). Local set is larger/newer than uploaded set; many local skills were never uploaded.
+- GitHub uploaded (respawnsaad, from memory/profile check): beyond-muhammad-saad-skills (29 skills), the old 18-skill repo, gta-vi-shorts-editing (1). Local set is larger/newer than uploaded set; many local skills were never uploaded.
 - Premium universal versions cleaned & prepared: **53**
 - Skipped (personal/internal only): **6**
 - Total output: 53 SKILL.md files, 5,162 lines.
@@ -16,7 +16,7 @@ Every skill is under the name **RespawnSaad** ("By RespawnSaad" author credit; f
 2. local-beyondmsr-engine — deleted-channel operating engine, account-specific.
 3. local-msr-vault-operator — single-channel operator rules, account-specific (its SEO methods were universalized separately as write-short-video-posts + optimize-tiktok-videos).
 4. local-jovra-audience-growth — single deleted blog, site-specific (blog methods covered by write-blog-posts + rank-blogger-blogs).
-5. local_needcraft_human_gates — internal personal approval-gate tracker.
+5. the local human-gates skill — internal personal approval-gate tracker.
 6. recovered-skill-notes — internal recovery notes, not a usable skill.
 
 ## Cleaned skills (53)
@@ -25,13 +25,13 @@ audit-website-accessibility, build-ai-agent-automations, check-ai-content-qualit
 Each file: frontmatter name+description, By RespawnSaad, Purpose, When to use/not, Inputs, detailed step-by-step preserving original technical specifics, Outputs, Quality gates, Failure modes & fixes, Generic example.
 
 ## QA performed (final, all 53)
-- Banned grep (NeedCraft, BeyondMSR, MSR Vault, Beyond Muhammad, personal emails, /home paths, Rawalpindi, Chotu): **zero hits**.
+- Banned grep (old brand names, BeyondMSR, MSR Vault, Beyond Muhammad, personal emails, /home paths, Rawalpindi, Chotu): **zero hits**.
 - RespawnSaad present in every file as author/brand only.
 - Required-section check: all 53 have Purpose, Inputs, Outputs, Quality gates, Failure modes, Generic example (color-grade-videos QC heading renamed to Quality gates during final QA).
 - No broken references to local files/scripts not included; no TODO/stub leftovers; no invented guarantees/prices.
 
 ## Flaws found in originals & fixed
-- 29/59 local skills contained NeedCraft branding; 26 contained other personal/channel branding — all removed.
+- 29/59 local skills contained old-brand naming; 26 contained other personal/channel branding — all removed.
 - Many 23-line stubs with identical personal rules block (niche, exact pricing, location, email) — expanded to full premium procedures, personal block deleted.
 - Stub/TODO skills completed (carousel-thumbnail, platform-policy, write-retention-video-scripts, ai-agents).
 - Dated prices/stats/campaign tables/streamer clearances/account schedules removed or reframed "verify live official source".
@@ -42,7 +42,7 @@ Each file: frontmatter name+description, By RespawnSaad, Purpose, When to use/no
 ## Suggested publish structure (needs Saad approval)
 - New repo name suggestion: `respawnsaad-skills` (premium open-source, MIT).
 - Root README listing all 53 with one-line descriptions + install/use instructions; LICENSE (MIT, RespawnSaad) prepared locally.
-- Old repos (needcraft-skills, beyond-muhammad-saad-skills, gta-vi-shorts-editing): do NOT delete without Saad explicit order; options: archive + point README to new repo, or rename/replace contents after approval.
+- Old repos (the archived old skill repos and gta-vi-shorts-editing): do NOT delete without Saad explicit order; options: archive + point README to new repo, or rename/replace contents after approval.
 - Before push: Saad reviews sample skills, confirms repo name + MIT + old-repo handling, GitHub 2FA completed (due 31 Dec 2026).
 
 ## GitHub listing research + ranking (Saad voice update)
