@@ -1,6 +1,33 @@
 # RespawnSaad Skills
 
-Open-source agent skills by RespawnSaad. Universal, detailed, quality-gated workflows for creators, builders, and operators. MIT licensed — free for every user.
+![RespawnSaad Skills](assets/readme-hero-gemini.jpg)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-54-blue.svg)](CATALOG.md)
+[![GitHub stars](https://img.shields.io/github/stars/respawnsaad/respawnsaad-skills?style=social)](https://github.com/respawnsaad/respawnsaad-skills/stargazers)
+
+**54 open-source agent skills. Tested. Honest. Open source.**
+
+Install one skill in one command:
+
+```bash
+npx skills add respawnsaad/respawnsaad-skills --skill skill-premium-auditor
+```
+
+Replace `skill-premium-auditor` with any skill name from the table below. Or copy any skill folder into your agent's skills directory.
+
+## Why use these skills?
+- Detailed, quality-gated workflows, not one-line prompts
+- Honest limits and failure modes in every skill, no fake guarantees
+- Universal and MIT licensed, free for every user
+- Audited with our own `skill-premium-auditor`, scores published
+
+## Quick example
+Ask your agent: "Audit this skill repo and tell me its premium score and top 5 upgrades." The `skill-premium-auditor` skill checks security, installability and quality, then grades it out of 100.
+
+Full list with details: [CATALOG.md](CATALOG.md) · Research: [GITHUB-SKILLS-RESEARCH-ARTICLE.md](GITHUB-SKILLS-RESEARCH-ARTICLE.md) · Contribute: [CONTRIBUTING.md](CONTRIBUTING.md)
+
+---
 
 Honest status (2026-12-18): audited with `skill-premium-auditor`; see [AUDIT-REPORT-2026-12-18.md](AUDIT-REPORT-2026-12-18.md) for scores. Not marketed as premium-graded until eval + live install evidence exists.
 
@@ -66,13 +93,13 @@ Honest status (2026-12-18): audited with `skill-premium-auditor`; see [AUDIT-REP
 Copy any skill folder into your agent's skills directory, or read the SKILL.md and follow its inputs, workflow, and quality gates.
 
 ## Install
-After publish (repo name/license pending maintainer approval): `npx skills add JokerHTML/respawnsaad-skills --skill <skill-name>`. Today: copy any skill folder into your agent's skills directory. Pin a version/commit when available; remove by deleting the folder.
+`npx skills add respawnsaad/respawnsaad-skills --skill <skill-name>`, or copy any skill folder into your agent's skills directory. Remove by deleting the folder.
 
 ## Compatibility matrix (honest, 2026-12-18)
 | Agent | Status |
 |---|---|
 | Any SKILL.md agent (copy-folder) | Tested locally 54/54 folders land with matching name |
-| Claude Code / Codex / Cursor / Gemini CLI / Copilot | Spec-clean portable core; live two-agent `npx skills add` test pending publish |
+| Claude Code / Codex / Cursor / Gemini CLI / Copilot | Spec-clean portable core; live two-agent `npx skills add` test in progress |
 | Claude-only fields | Isolated; core uses portable frontmatter only |
 
 ## FAQ
