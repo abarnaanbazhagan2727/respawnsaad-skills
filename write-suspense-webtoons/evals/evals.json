@@ -1,0 +1,17 @@
+{
+ "skill": "write-suspense-webtoons",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use write-suspense-webtoons on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "[ ] Hook understood in 2 seconds; story understood muted.",
+    "[ ] 6\u20139 panels, 30\u201345 seconds; no repeated information.",
+    "[ ] Dialogue within word budgets and spelling-checked before lettering.",
+    "[ ] Cliffhanger is honest, adds information, and will be resolved.",
+    "[ ] Fully original; no copied characters, scenes, or identity."
+   ]
+  }
+ ]
+}

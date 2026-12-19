@@ -8,7 +8,7 @@ They cover video editing, YouTube, webtoon stories, SEO, thumbnails, colour grad
 Honest part: I audited my own pack first. 1 Professional, 38 Solid, 15 Draft, 0 Premium yet. The scores are public in the repo. I will keep improving them in the open.
 
 Install one skill:
-npx skills add respawnsaad/respawnsaad-skills --skill skill-premium-auditor
+npx skills add respawnsaad/respawnsaad-skills --skill audit-agent-skills
 
 Repo: https://github.com/respawnsaad/respawnsaad-skills
 

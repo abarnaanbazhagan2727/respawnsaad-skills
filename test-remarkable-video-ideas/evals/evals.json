@@ -1,0 +1,17 @@
+{
+ "skill": "test-remarkable-video-ideas",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use test-remarkable-video-ideas on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "The violation is traceable to a timestamp. No beat without a timestamp.",
+    "The payoff is visible on screen, early, exactly as titled.",
+    "Remarkable, not random: weirdness with no reaction or consequence is noise.",
+    "Difficulty check passed: easy picks got a second, harder look.",
+    "No invented moment, number, quote, view count, or testimonial. Quote only words actually said, transcript-checked."
+   ]
+  }
+ ]
+}

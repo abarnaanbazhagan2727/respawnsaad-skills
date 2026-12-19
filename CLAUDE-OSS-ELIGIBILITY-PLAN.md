@@ -11,7 +11,7 @@ Phase 4 Apply only when a track is honestly met, official claude.com page only
 Weekly tracker: merged PRs, contributors, downloads, activity date
 
 ## Tracker update 2026-12-18
-- Repo published: https://github.com/JokerHTML/respawnsaad-skills (146 files, 54 skills, MIT, 20 topics, 5 contributor issues)
+- Repo published: https://github.com/respawnsaad/respawnsaad-skills (146 files, 54 skills, MIT, 20 topics, 5 contributor issues)
 - Old repos updated with pointer README + description, not deleted/archived
 - Profile updated to RespawnSaad
 - Merged external PRs: 0 / 100
@@ -27,3 +27,6 @@ Weekly tracker: merged PRs, contributors, downloads, activity date
 - gta-vi-shorts-editing: 0 stars, 0 forks, 0 open issues
 - Merged external PRs: 0/100. Open external PR submitted today: https://github.com/metraflaxtech-png/agent-toolbelt/pull/36 (docs snippet, closes their issue 29, awaiting maintainer review)
 - Account created 2025-11-04, 2-year rule Nov 2027. Downloads not measured.
+
+## Saad rule 19 Dec 2026
+Har external PR: issue deeply parho, web search karo, proper fix find karke bhejo. Koi cheez aisay hi send nahi karni. Pure legit, AI feel bilkul nahi, har issue ka genuine hal. Hal pakka na ho to skip.

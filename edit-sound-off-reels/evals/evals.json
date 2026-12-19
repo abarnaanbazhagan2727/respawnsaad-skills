@@ -1,0 +1,17 @@
+{
+ "skill": "edit-sound-off-reels",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use edit-sound-off-reels on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "[ ] Duration 32\u201340s target; panels 3\u20136s; reading load \u226415 chars/sec per bubble.",
+    "[ ] Hook visible immediately; no logo intro.",
+    "[ ] Camera moves varied per panel with intent; no uniform zoompan/Ken Burns throughout.",
+    "[ ] Bubble pop/fade synced; text readable muted at phone size.",
+    "[ ] Effects only on story beats (flash/shake/flicker rules above)."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "skill": "animate-video-graphics",
+ "note": "Generated 2026-12-18 from When to use / When not to use. Judge trigger on held-out half; tune description only on tuning half.",
+ "should_trigger": [
+  {
+   "prompt": "Help me with this: Every animated short-form video, inside your reel or explainer pipeline. This skill owns how elements move; the pipeline skill owns production around it.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Code-rendered animation (frame-by-frame) and timeline editing alike; the tokens and budgets transfer.",
+   "split": "held-out"
+  }
+ ],
+ "should_not_trigger": [
+  {
+   "prompt": "Help me with this: Live-action footage where camera movement is the motion; use cinematography rules instead.",
+   "split": "tuning"
+  },
+  {
+   "prompt": "Help me with this: Decorative loops, loaders, or ambient backgrounds with no information to carry.",
+   "split": "held-out"
+  },
+  {
+   "prompt": "Help me with this: To rescue a weak concept. If a scene needs a seventh transition type or a new easing curve to work, the scene concept is wrong; rebuild the scene.",
+   "split": "tuning"
+  }
+ ]
+}

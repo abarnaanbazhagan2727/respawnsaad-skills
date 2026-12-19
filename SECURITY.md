@@ -1,12 +1,12 @@
 # Security Policy
 
-By RespawnSaad. This pack is instruction-only except `skill-premium-auditor/scripts/` (5 read-only Python stdlib scripts: inventory, frontmatter validation, static scan, link check, scoring). No skill in this pack should ask you to paste passwords, OTPs, API keys, or private client data into a prompt, doc, or screenshot.
+By RespawnSaad. This pack is instruction-only except `audit-agent-skills/scripts/` (5 read-only Python stdlib scripts: inventory, frontmatter validation, static scan, link check, scoring). No skill in this pack should ask you to paste passwords, OTPs, API keys, or private client data into a prompt, doc, or screenshot.
 
 ## Permission table
 | Skill type | Reads | Writes / side effects | Approval gate |
 |---|---|---|---|
 | Instruction-only skills (53) | Files you provide | Drafts/outputs you request | You review before publishing/sending |
-| skill-premium-auditor scripts | Target skill folder (read-only) | Report files you name | Apply mode only on branch/PR with your approval; never auto-merge/publish |
+| audit-agent-skills scripts | Target skill folder (read-only) | Report files you name | Apply mode only on branch/PR with your approval; never auto-merge/publish |
 | Publishing/scheduling/job/deploy skills | Account/content you provide | Posts, applications, deploys | Explicit approval per batch; verify live before any retry; never pay fees or enter credentials for you |
 
 ## Reporting a vulnerability

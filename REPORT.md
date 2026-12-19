@@ -6,7 +6,7 @@ Every skill is under the name **RespawnSaad** ("By RespawnSaad" author credit; f
 
 ## Counts
 - Local skills inventoried: 59 (~/workspace/custom-skills/)
-- GitHub uploaded (JokerHTML, from memory/profile check): beyond-muhammad-saad-skills (29 skills), needcraft-skills (18 skills), gta-vi-shorts-editing (1). Local set is larger/newer than uploaded set; many local skills were never uploaded.
+- GitHub uploaded (respawnsaad, from memory/profile check): beyond-muhammad-saad-skills (29 skills), needcraft-skills (18 skills), gta-vi-shorts-editing (1). Local set is larger/newer than uploaded set; many local skills were never uploaded.
 - Premium universal versions cleaned & prepared: **53**
 - Skipped (personal/internal only): **6**
 - Total output: 53 SKILL.md files, 5,162 lines.
@@ -14,30 +14,30 @@ Every skill is under the name **RespawnSaad** ("By RespawnSaad" author credit; f
 ## Skipped with reason
 1. local-beyondmsr-voice-clone — personal voice clone, identity-specific, not universal/safe to open-source as-is.
 2. local-beyondmsr-engine — deleted-channel operating engine, account-specific.
-3. local-msr-vault-operator — single-channel operator rules, account-specific (its SEO methods were universalized separately as video-post-writing-seo + tiktok-video-seo).
-4. local-jovra-audience-growth — single deleted blog, site-specific (blog methods covered by blog-writing + blogger-seo-ranking).
+3. local-msr-vault-operator — single-channel operator rules, account-specific (its SEO methods were universalized separately as write-short-video-posts + optimize-tiktok-videos).
+4. local-jovra-audience-growth — single deleted blog, site-specific (blog methods covered by write-blog-posts + rank-blogger-blogs).
 5. local_needcraft_human_gates — internal personal approval-gate tracker.
 6. recovered-skill-notes — internal recovery notes, not a usable skill.
 
 ## Cleaned skills (53)
-a11y-performance-audit, ai-agents-automation, ai-content-qa, ai-seo-discovery, ai-tool-research, analytics-experiment-log, animated-reel, astro-static-builder, autonomous-webtoon-operator, blog-writing, blogger-seo-ranking, carousel-thumbnail-design, character-consistency-bible, cliffhanger-publishing-analytics, cloudflare-deploy-domain, color-grading, delegated-job-application-gate, description-writing, fb-ig-scheduling, feedback-loop, game-stream-clips, gaming-channel-growth-playbook, gumroad-regression-qa, honest-positioning-copy, human-reply, lead-magnet-checklist, linkedin-launch-pack, motion-graphics, motion-with-restraint, muted-first-reel-assembly, platform-policy-disclosure, portfolio-ux-blueprint, post-publish-qa, pricing-faq-objection, prompt-writing, purple-cow, sample-breakdown-builder, seo-og-social-card, shorts-zero-views-fix, speech-bubble-lettering-cover, suspense-webtoon-story-engine, thumbnail-design, tiktok-video-seo, top5-rankings, trend-intelligence, verified-positioning-gate, video-post-writing-seo, video-script-retention, viral-seo, visual-system-screenshot, webtoon-panel-prompt-director, whop-clipping-monetization, youtube-operator.
+audit-website-accessibility, build-ai-agent-automations, check-ai-content-quality, research-ai-seo-keywords, verify-ai-tool-claims, track-content-experiments, create-animated-reels, build-astro-websites, produce-webtoon-series, write-blog-posts, rank-blogger-blogs, design-carousel-visuals, maintain-character-consistency, publish-cliffhanger-series, deploy-cloudflare-websites, color-grade-videos, apply-jobs-for-candidates, write-youtube-descriptions, schedule-facebook-instagram-posts, turn-feedback-into-fixes, create-gaming-stream-clips, grow-gaming-channels, test-gumroad-listings, write-honest-positioning-copy, write-human-comment-replies, create-checklist-lead-magnet, launch-on-linkedin, animate-video-graphics, add-website-motion, edit-sound-off-reels, check-social-platform-policy, design-portfolio-websites, verify-social-posts, write-pricing-faq-pages, write-ai-tutorial-prompts, test-remarkable-video-ideas, build-sample-clip-breakdowns, set-seo-social-cards, fix-zero-view-shorts, letter-webtoon-panels, write-suspense-webtoons, design-youtube-thumbnails, optimize-tiktok-videos, create-top-five-rankings, scan-weekly-trends, position-from-verified-skills, write-short-video-posts, write-retention-video-scripts, optimize-shorts-discovery, design-website-visual-systems, write-webtoon-panel-prompts, earn-from-clipping-campaigns, manage-youtube-channels.
 
 Each file: frontmatter name+description, By RespawnSaad, Purpose, When to use/not, Inputs, detailed step-by-step preserving original technical specifics, Outputs, Quality gates, Failure modes & fixes, Generic example.
 
 ## QA performed (final, all 53)
 - Banned grep (NeedCraft, BeyondMSR, MSR Vault, Beyond Muhammad, personal emails, /home paths, Rawalpindi, Chotu): **zero hits**.
 - RespawnSaad present in every file as author/brand only.
-- Required-section check: all 53 have Purpose, Inputs, Outputs, Quality gates, Failure modes, Generic example (color-grading QC heading renamed to Quality gates during final QA).
+- Required-section check: all 53 have Purpose, Inputs, Outputs, Quality gates, Failure modes, Generic example (color-grade-videos QC heading renamed to Quality gates during final QA).
 - No broken references to local files/scripts not included; no TODO/stub leftovers; no invented guarantees/prices.
 
 ## Flaws found in originals & fixed
 - 29/59 local skills contained NeedCraft branding; 26 contained other personal/channel branding — all removed.
 - Many 23-line stubs with identical personal rules block (niche, exact pricing, location, email) — expanded to full premium procedures, personal block deleted.
-- Stub/TODO skills completed (carousel-thumbnail, platform-policy, video-script-retention, ai-agents).
+- Stub/TODO skills completed (carousel-thumbnail, platform-policy, write-retention-video-scripts, ai-agents).
 - Dated prices/stats/campaign tables/streamer clearances/account schedules removed or reframed "verify live official source".
 - Brand-locked fonts/palettes/hashtag lines/subscribe lines made configurable defaults/placeholders.
-- Proprietary script dependencies rewritten tool-agnostic (game-stream-clips).
-- Deleted-account history removed (gumroad-regression-qa kept as general method).
+- Proprietary script dependencies rewritten tool-agnostic (create-gaming-stream-clips).
+- Deleted-account history removed (test-gumroad-listings kept as general method).
 
 ## Suggested publish structure (needs Saad approval)
 - New repo name suggestion: `respawnsaad-skills` (premium open-source, MIT).

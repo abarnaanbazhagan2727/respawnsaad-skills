@@ -11,7 +11,7 @@ By RespawnSaad
 1. **Publishing a new skill?** Start with sections 1, 4, 5, and the checklist in section 8.
 2. **Grading an existing skill?** Use the 100-point rubric and hard caps in section 9. Score evidence, never claims.
 3. **Upgrading over time?** Follow the weekly, monthly, quarterly, and event-driven process in section 10.
-4. **Want this done repeatably?** Use the companion `skill-premium-auditor` skill described in section 11. It applies this article as a read-only audit first, then proposes prioritised upgrades, and only applies changes after explicit approval on a branch or pull request.
+4. **Want this done repeatably?** Use the companion `audit-agent-skills` skill described in section 11. It applies this article as a read-only audit first, then proposes prioritised upgrades, and only applies changes after explicit approval on a branch or pull request.
 5. **Checking a fact?** Counts, prices, marketplace terms, and agent support move quickly. Every figure below is a dated snapshot. Re-verify live before pricing, publishing, or promising support.
 
 ## Contents
@@ -48,7 +48,7 @@ By RespawnSaad
 4. **Top repos win on methodology + audience + install breadth, not metadata stuffing.** Live on 18 Dec 2026: `mattpocock/skills` 351.9k stars with no visible topics; `obra/superpowers` 340.3k stars, 8 topics, MIT, multi-harness plugins, releases; `anthropics/skills` 209.3k stars, 1 topic, no root LICENSE. Metadata hygiene helps strangers find and trust you; it does not substitute for a sharp, opinionated workflow people actually use.
 5. **Premium = proven.** Anthropic's own `skill-creator` runs with-skill vs baseline subagents, grades assertions, benchmarks pass-rate/time/tokens, and tunes the description on should/should-not-trigger queries. If you cannot show that evidence, you have an ordinary skill with premium packaging.
 6. **Security is a hard gate, not a category you can average away.** Skills run with the agent's permissions; bundled scripts, hooks, MCP configs, `allowed-tools`, and dynamic `` !`command` `` injection are the blast radius. Published audits in 2026 found large minorities of public skills with flaws — a premium listing must be auditable line-by-line.
-7. This report delivers: (§2) comparison table of top repos, (§8) complete premium-listing checklist, (§9) 100-point scoring rubric with levels and hard gates, (§10) upgrade/update process, (§11) blueprint for ONE meta-skill (`skill-premium-auditor`) that audits, grades, suggests upgrades, and — via scheduled CI, not magic — re-checks periodically.
+7. This report delivers: (§2) comparison table of top repos, (§8) complete premium-listing checklist, (§9) 100-point scoring rubric with levels and hard gates, (§10) upgrade/update process, (§11) blueprint for ONE meta-skill (`audit-agent-skills`) that audits, grades, suggests upgrades, and — via scheduled CI, not magic — re-checks periodically.
 
 ---
 
@@ -291,10 +291,10 @@ Score evidence, not claims. “Not tested / not shown” = 0 for that item. Reco
 
 ### 11. Blueprint: ONE meta-skill that audits, grades, suggests upgrades, updates periodically
 
-**Name:** `skill-premium-auditor` (folder must match). **Invocation:** user-invoked by default (`disable-model-invocation: true` in Claude variant) because auditing third-party code + proposing edits is high-trust; read-only audit mode may be model-invoked only if tools are read-only. **Promise:** given a GitHub repo URL or local folder, produce an evidence-cited premium grade (§9), security verdict, and prioritised upgrade plan; optionally apply approved upgrades on a branch; periodically re-check and report drift. It does **not** execute untrusted skill scripts, auto-merge, auto-publish, buy stars/installs, or claim scanner output = safety certification.
+**Name:** `audit-agent-skills` (folder must match). **Invocation:** user-invoked by default (`disable-model-invocation: true` in Claude variant) because auditing third-party code + proposing edits is high-trust; read-only audit mode may be model-invoked only if tools are read-only. **Promise:** given a GitHub repo URL or local folder, produce an evidence-cited premium grade (§9), security verdict, and prioritised upgrade plan; optionally apply approved upgrades on a branch; periodically re-check and report drift. It does **not** execute untrusted skill scripts, auto-merge, auto-publish, buy stars/installs, or claim scanner output = safety certification.
 
 ```text
-skill-premium-auditor/
+audit-agent-skills/
 ├── SKILL.md                  # <400 lines: modes, workflow, gates, output contract
 ├── references/
 │   ├── rubric.md             # §9 rubric + hard gates + evidence rules
@@ -321,7 +321,7 @@ skill-premium-auditor/
 **Frontmatter (portable core):**
 ```yaml
 ---
-name: skill-premium-auditor
+name: audit-agent-skills
 description: Audits a GitHub agent skill or skill pack, grades its premium level out of 100, checks security and installability, and produces a prioritised upgrade plan. Use when the user asks to audit, grade, review, score, improve, or update a SKILL.md skill or skills repository. Do not use for general code review, writing a skill from scratch, or executing an untrusted skill.
 license: MIT
 compatibility: Requires git and Python 3.11+; network only to fetch the target repo the user names.
@@ -434,4 +434,4 @@ Use this order. Do not start with promotion, and do not publish first and audit 
 - **40-59:** draft. Keep private or clearly label beta.
 - **Below 40, or any do-not-install security verdict:** do not publish as a trusted skill.
 
-The companion `skill-premium-auditor` skill turns this appendix into a repeatable workflow with deterministic inventory, validation, static-scan, link-check, and scoring scripts.
+The companion `audit-agent-skills` skill turns this appendix into a repeatable workflow with deterministic inventory, validation, static-scan, link-check, and scoring scripts.

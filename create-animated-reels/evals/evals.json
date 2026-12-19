@@ -1,0 +1,17 @@
+{
+ "skill": "create-animated-reels",
+ "note": "Agent-run eval 2026-12-18: follow SKILL.md on a small synthetic task, grade assertions with quoted evidence. No baseline run; not a benchmark.",
+ "evals": [
+  {
+   "id": "core-task",
+   "prompt": "Use create-animated-reels on a small synthetic example you state clearly. Show inputs, workflow steps taken, output, and quality-gate checklist result.",
+   "assertions": [
+    "[ ] Frame 1 passes the retention test: the hook reads instantly, sound off.",
+    "[ ] One idea only; every effect has a stated purpose.",
+    "[ ] Every claim traces to the claims source; practice or illustrative examples are labelled as such.",
+    "[ ] No fabricated sales, clients, testimonials, screenshots, or revenue.",
+    "[ ] Text readable on a phone at arm's length; contrast at least 4.5:1."
+   ]
+  }
+ ]
+}
